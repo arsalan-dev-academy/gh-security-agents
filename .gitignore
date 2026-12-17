@@ -1,0 +1,10 @@
+# Secrets and local config
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+instance/
